@@ -47,3 +47,5 @@ sudo systemctl reload apache2
 ```
 
 Ohjeen luonnissa käytetty DigitalOceanin Debian ja Apache -opasta: [https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-debian-11#step-5-setting-up-virtual-hosts-recommended](https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-debian-11#step-5-setting-up-virtual-hosts-recommended)
+
+> :TIP: vinkki: muuta Marzipanon raivostuttavan hidas sekunnin kestävä häivytys 100 millisekuntiin seuraavasti:
