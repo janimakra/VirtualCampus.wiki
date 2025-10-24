@@ -1,6 +1,6 @@
 ## Virtuaalikoneen asetukset
 
-[Virtuaalikoneen asetukset tästä tarvittaessa](https://github.com/Raision-seudun-koulutuskuntayhtyma/virtualCampus/wiki#virtualcampus)
+[Virtuaalikoneen tarkemmat asetukset tästä tarvittaessa](https://github.com/Raision-seudun-koulutuskuntayhtyma/virtualCampus/wiki#virtualcampus)
 
 Virtuaalikone toimii `vmnet2`-verkossa, jossa ei ole DNS-palvelua tai DHCP-palvelinta. Verkossa on NAT-palvelin, joka mahdollistaa internetin käyttämisen.
 
